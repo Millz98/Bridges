@@ -1,0 +1,8 @@
+# Standalone Bridges Client - Minimal Requirements
+# Only the essential packages needed to run the client
+
+# HTTP requests
+requests>=2.31.0
+
+# That's it! The standalone client only needs requests
+# All other functionality uses built-in Python modules

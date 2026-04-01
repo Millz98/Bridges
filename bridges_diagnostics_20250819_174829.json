@@ -1,0 +1,196 @@
+{
+  "timestamp": "2025-08-19T17:48:28.264662",
+  "server_id": "BRIDGE-4E30E566CF53F607",
+  "system_info": {
+    "python_version": "3.13.3",
+    "operating_system": "Darwin 24.6.0",
+    "working_directory": "/Users/davemills/Documents/Projects/bridges",
+    "project_root": "/Users/davemills/Documents/Projects/bridges",
+    "free_disk_space_gb": 117.06,
+    "memory_info": "psutil not available",
+    "System Information": {
+      "status": "Gathered",
+      "details": "Python 3.13.3, Darwin 24.6.0",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.265469"
+    }
+  },
+  "file_validation": {
+    "total_files": 15,
+    "sender.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.266711"
+    },
+    "quick_check.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.267531"
+    },
+    "bridges.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.337168"
+    },
+    "viewer.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.344152"
+    },
+    "test_bridges.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.346647"
+    },
+    "standalone_client.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.375167"
+    },
+    "cargo.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.351572"
+    },
+    "client.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.356649"
+    },
+    "receiver.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.357722"
+    },
+    "deploy_standalone_client.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.359040"
+    },
+    "validate_bridges.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.364013"
+    },
+    "update_server.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.367516"
+    },
+    "start_bridges.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.370476"
+    },
+    "test_connection.py": {
+      "status": "PASSED",
+      "details": "All checks passed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.376369"
+    },
+    "Summary": {
+      "status": "ALL PASSED",
+      "details": "15 files validated successfully",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.376396"
+    }
+  },
+  "system_health": {
+    "Server ID": {
+      "status": "Found",
+      "details": "Server ID: BRIDGE-4E30E566CF53F607",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.376623"
+    },
+    "Archiver Storage": {
+      "status": "Found",
+      "details": "1 storage folder(s)",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.376858"
+    },
+    "Requirements File": {
+      "status": "Found",
+      "details": "Dependencies file present",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.376888"
+    },
+    "Git Configuration": {
+      "status": "Found",
+      "details": ".gitignore present",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.376904"
+    }
+  },
+  "network_tests": {
+    "Local Server": {
+      "status": "Running",
+      "details": "Port 8080 responding (Status: 200)",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:28.382060"
+    },
+    "Update Server": {
+      "status": "Error",
+      "details": "Port 5000 responding with status 403",
+      "severity": "WARNING",
+      "timestamp": "2025-08-19T17:48:28.384036"
+    },
+    "External Connectivity": {
+      "status": "Working",
+      "details": "Internet access confirmed",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:29.592168"
+    }
+  },
+  "performance_metrics": {
+    "total_python_size_kb": 161.57,
+    "File Sizes": {
+      "status": "Normal",
+      "details": "Total: 161.6KB",
+      "severity": "SUCCESS",
+      "timestamp": "2025-08-19T17:48:29.594227"
+    },
+    "System Metrics": {
+      "status": "Unavailable",
+      "details": "psutil not installed",
+      "severity": "INFO",
+      "timestamp": "2025-08-19T17:48:29.594363"
+    }
+  },
+  "overall_status": "WARNING",
+  "recommendations": [
+    "System appears healthy - ready to run",
+    "Run diagnostics after any system updates",
+    "Contact Bridges HQ support if issues persist"
+  ],
+  "diagnostic_history": [
+    {
+      "timestamp": "2025-08-19T17:48:09.590579",
+      "overall_status": "WARNING",
+      "server_id": "BRIDGE-4E30E566CF53F607",
+      "summary": {
+        "file_validation": "ALL PASSED",
+        "system_health": "OK",
+        "network_status": "OK"
+      },
+      "key_issues": []
+    }
+  ],
+  "consolidation_info": {
+    "consolidated_at": "2025-08-19T17:48:29.595985",
+    "reports_consolidated": 1,
+    "total_history_entries": 1
+  }
+}

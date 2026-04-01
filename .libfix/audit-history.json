@@ -1,0 +1,71 @@
+{
+  "project_path": "/Users/davemills/Documents/Projects/bridges",
+  "first_audit": "2026-04-01T06:44:22.513495",
+  "last_audit": "2026-04-01T06:48:50.165052",
+  "total_audits": 3,
+  "resolved": [
+    {
+      "package_name": "py_compile",
+      "issue_type": "missing",
+      "resolved_at": "2026-04-01T06:44:37.598395",
+      "action": "added_to_requirements",
+      "files_affected": []
+    },
+    {
+      "package_name": "tkinter",
+      "issue_type": "missing",
+      "resolved_at": "2026-04-01T06:44:37.598956",
+      "action": "added_to_requirements",
+      "files_affected": []
+    },
+    {
+      "package_name": "standalone_client",
+      "issue_type": "missing",
+      "resolved_at": "2026-04-01T06:44:37.599197",
+      "action": "added_to_requirements",
+      "files_affected": []
+    },
+    {
+      "package_name": "psutil",
+      "issue_type": "missing",
+      "resolved_at": "2026-04-01T06:44:37.599472",
+      "action": "added_to_requirements",
+      "files_affected": []
+    },
+    {
+      "package_name": "bridges",
+      "issue_type": "missing",
+      "resolved_at": "2026-04-01T06:44:37.599710",
+      "action": "added_to_requirements",
+      "files_affected": []
+    },
+    {
+      "package_name": "ciso8601",
+      "issue_type": "unused",
+      "resolved_at": "2026-04-01T06:44:54.333178",
+      "action": "removed",
+      "files_affected": [
+        "/Users/davemills/Documents/Projects/bridges/requirements.txt"
+      ]
+    },
+    {
+      "package_name": "Werkzeug",
+      "issue_type": "unused",
+      "resolved_at": "2026-04-01T06:44:54.333448",
+      "action": "removed",
+      "files_affected": [
+        "/Users/davemills/Documents/Projects/bridges/requirements.txt"
+      ]
+    },
+    {
+      "package_name": "PyYAML",
+      "issue_type": "unused",
+      "resolved_at": "2026-04-01T06:44:54.333567",
+      "action": "removed",
+      "files_affected": [
+        "/Users/davemills/Documents/Projects/bridges/requirements.txt"
+      ]
+    }
+  ],
+  "acknowledged": []
+}

@@ -1,0 +1,18 @@
+# Bridges - Secure Communication Platform
+# Essential dependencies only
+
+# Web framework
+Flask>=2.3.0
+
+# Cryptography and security
+cryptography>=41.0.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Data handling
+py_compile
+tkinter
+standalone_client
+psutil
+bridges
